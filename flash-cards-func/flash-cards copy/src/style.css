@@ -1,0 +1,175 @@
+.app-container {
+  padding: 20px;
+  font-family: sans-serif;
+  background: #f5f5f5;
+  min-height: 100vh;
+}
+
+.deck-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.deck-counter {
+  font-size: 12px;
+  text-align: right;
+  max-width: 400px;
+  margin-top: 4px;
+}
+
+.deck-counter.normal {
+  color: gray;
+}
+
+.deck-counter.limit {
+  color: red;
+}
+
+.btn {
+  margin-top: 10px;
+  padding: 8px 14px;
+  background: #e0e0e0;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #d5d5d5;
+}
+
+.deck-list {
+  list-style: none;
+  padding: 0;
+}
+
+.deck-item {
+  display: flex;
+  gap: 10px;
+  margin: 6px 0;
+}
+
+.deck-select {
+  padding: 6px 10px;
+  border: 1px solid #bbb;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.deck-select.active {
+  background: #dff0ff;
+  border-color: #7bbcff;
+}
+
+.deck-delete {
+  padding: 6px 10px;
+  border: 1px solid #f5a5a5;
+  background: #ffecec;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.deck-delete:hover {
+  background: #ffdada;
+}
+
+.card-form {
+  margin-top: 20px;
+  max-width: 600px;
+}
+
+.field {
+  margin-bottom: 10px;
+}
+
+.field textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  resize: vertical;
+}
+
+.counter {
+  font-size: 12px;
+  text-align: right;
+  color: gray;
+}
+
+.card-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.card-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-text {
+  font-size: 14px;
+}
+
+.card-front {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.card-back {
+  color: #444;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.study-view {
+  margin-top: 20px;
+}
+
+.study-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 20px auto;
+  width: 100%;
+  max-width: 95%;
+  min-height: 60px;
+  overflow-wrap: anywhere;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  text-align: center;
+  border-radius: 10px;
+  background: white;
+  transition: background-color 0.25s ease;
+}
+
+.question-side {
+  background-color: #e9f3ff;
+}
+
+.answer-side {
+  background-color: #eaffea;
+}
+
+.study-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+

@@ -1,0 +1,46 @@
+input {
+  max-width: 200px;
+}
+
+table {
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td {
+  max-width: 200px;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+body {
+  background-color: #f5f5f5;
+  color: #222;
+  font-family: sans-serif;
+}
+
+.study-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 20px 0;
+  min-height: 60px;
+  width: 100%;
+  overflow-wrap: anywhere;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  text-align: center;
+  border-radius: 10px;
+  background: white;
+  transition: background-color 0.25s ease;
+}
+
+.question-side {
+  background-color: #e9f3ff;
+}
+
+.answer-side {
+  background-color: #eaffea;
+}
